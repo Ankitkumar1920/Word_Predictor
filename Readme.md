@@ -1,0 +1,1 @@
+Word Predictor is a deep learning project that leverages Long Short Term Memory (LSTM) networks to predict the next word in a given sequence of words. This project demonstrates how LSTM networks, which excel at handling sequential data, can be applied to natural language processing tasks like word prediction.
